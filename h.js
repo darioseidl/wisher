@@ -1,6 +1,6 @@
 const data = window.location.search;
 
-const fname = document.getElementById('fname');
+const word = document.getElementById('word');
 const timer = document.getElementById('timer');
 const wisher = document.getElementById('wisher');
 let urlParam = new URLSearchParams(data);
@@ -41,7 +41,7 @@ function startCountdown(targetDate) {
             //console.log("Countdown finished!");
             document.getElementById('countdown').style.display = 'none';
 
-            startGreetings();
+            void startGreetings();
         } else {
             document.getElementById('countdown').style.display = 'flex';
             // Calculate time components
@@ -68,53 +68,6 @@ startCountdown(date);
 
 function startGreetings() {
     document.getElementById('greetings').style.display = 'flex';
-    fname.textContent = String(n);
+    word.textContent = String(n);
     wisher.textContent = String("In Liebe, dein " + m + ".");
-    // Start displaying quotes
-    // setTimeout(() => {
-    //     displayQuote(); // Show the first quote
-    //     setInterval(displayQuote, 6000); // Change quote every 3 seconds
-    // }, 5000);
 }
-
-let BDquotes = [
-    "🥳 Cheers to another year of being amazing! Have the best birthday ever!",
-    "💫Another trip around the sun and still glowing brighter than ever!",
-    "🌻Another year older, wiser, and way cooler",
-    "🎉Here's to a year of dreams fulfilled, goals achieved, and memories created",
-    "🪐May your day be full of cosmic joy and stellar surprises.",
-    "💖May your birthday be as special and incredible as you make everyone feel every day.",
-    "🥂May your day be sweeter than your favorite dessert and just as memorable",
-    "✨ Keep shining and spreading your magic.",
-];
-BDquotes.push(`🎂Go ahead, eat all the cake you want today—it's your day ${n}!`);
-
-const quoteContainer = document.getElementById('slider');
-let currentIndex = 0;
-
-// Function to handle showing and animating quotes
-function displayQuote() {
-    const allQuotes = document.querySelectorAll('.quote');
-
-    // Hide all quotes
-    allQuotes.forEach(quote => {
-        quote.style.display = 'none'; // Hide the quote
-        quote.style.animation = 'none'; // Reset the animation
-    });
-
-    // Show and animate the current quote
-    const currentQuote = allQuotes[currentIndex];
-    currentQuote.style.display = 'block';
-    currentQuote.style.animation = 'opacity 6s infinite';
-
-    // Move to the next quote
-    currentIndex = (currentIndex + 1) % BDquotes.length;
-}
-
-// Add quotes to the DOM
-BDquotes.forEach(quote => {
-    const quoteDiv = document.createElement('div');
-    quoteDiv.classList.add('quote');
-    quoteDiv.textContent = quote;
-    quoteContainer.appendChild(quoteDiv);
-});

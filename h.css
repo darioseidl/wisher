@@ -218,7 +218,7 @@ body {
     flex-direction: column;
 }
 
-#happybd {
+#header {
     margin-top: 10vh;
     color: rgb(255, 248, 212);
     font-size: clamp(2rem, 5vw, 4rem);
@@ -233,7 +233,7 @@ body {
     animation-delay: 1s;
 }
 
-#fname {
+#word {
     color: rgb(205, 248, 254);
     font-size: clamp(2rem, 5vw, 4rem);
     font-family: 'sunflower';
@@ -246,7 +246,7 @@ body {
     animation-delay: 3s;
 }
 
-.otter {
+.image {
     align-self: center;
     width: 200px;
     opacity: 0; /* Initially hidden */
