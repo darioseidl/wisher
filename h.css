@@ -235,7 +235,7 @@ body {
 
 #word {
     color: rgb(205, 248, 254);
-    font-size: clamp(1rem, 3vw, 2rem);
+    font-size: clamp(2rem, 5vw, 4rem);
     font-family: 'sunflower';
     text-shadow: 0 0 0.6vw rgba(153, 239, 252, 0.795),
     0 0 1.2vw rgba(93, 232, 253, 0.645),

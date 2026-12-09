@@ -5,7 +5,7 @@ const timer = document.getElementById('timer');
 const wisher = document.getElementById('wisher');
 let urlParam = new URLSearchParams(data);
 
-let n = urlParam.get('n') || "Wähle eins der vergangenen 7 Worte als Thema und schreibe ein Gedicht dazu, in dem mindestens 4 der verbleibenden 6 Worte vorkommen";
+let n = urlParam.get('n') || "Hallelujah";
 let d = urlParam.get('d') || "7.12";
 let m = urlParam.get('m') || "Dario";
 
