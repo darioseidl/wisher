@@ -6,7 +6,7 @@ const wisher = document.getElementById('wisher');
 let urlParam = new URLSearchParams(data);
 
 let n = urlParam.get('n') || "Hallelujah";
-let d = urlParam.get('d') || "7.12";
+let d = urlParam.get('d') || "9.12";
 let m = urlParam.get('m') || "Dario";
 
 const input = d; // Example input
