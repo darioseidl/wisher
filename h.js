@@ -5,8 +5,8 @@ const timer = document.getElementById('timer');
 const wisher = document.getElementById('wisher');
 let urlParam = new URLSearchParams(data);
 
-let n = urlParam.get('n') || "Hallelujah";
-let d = urlParam.get('d') || "9.12";
+let n = urlParam.get('n') || "Affen";
+let d = urlParam.get('d') || "10.12";
 let m = urlParam.get('m') || "Dario";
 
 const input = d; // Example input
