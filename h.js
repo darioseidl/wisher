@@ -5,7 +5,7 @@ const timer = document.getElementById('timer');
 const wisher = document.getElementById('wisher');
 let urlParam = new URLSearchParams(data);
 
-let n = urlParam.get('n') || "Pistaziencrèmepalatschinken";
+let n = urlParam.get('n') || "Banane";
 let d = urlParam.get('d') || "16.12";
 let m = urlParam.get('m') || "Dario";
 
