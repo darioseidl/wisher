@@ -5,8 +5,8 @@ const timer = document.getElementById('timer');
 const wisher = document.getElementById('wisher');
 let urlParam = new URLSearchParams(data);
 
-let n = urlParam.get('n') || "Buchteln";
-let d = urlParam.get('d') || "23.12";
+let n = urlParam.get('n') || "Wähle eins der vergangenen 7 Wörter als Thema und schreibe ein Gedicht dazu, in dem mindestens 4 der verbleibenden 6 Wörter vorkommen";
+let d = urlParam.get('d') || "24.12";
 let m = urlParam.get('m') || "Dario";
 
 const input = d; // Example input
@@ -69,5 +69,5 @@ startCountdown(date);
 function startGreetings() {
     document.getElementById('greetings').style.display = 'flex';
     word.textContent = String(n);
-    wisher.textContent = String("In Liebe, dein " + m + ".");
+    wisher.textContent = String("Frohe Weihnachten, dein " + m + ".");
 }
